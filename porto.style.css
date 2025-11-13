@@ -1,0 +1,641 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* === SLIDES === */
+.slide {
+  background-color: #d8a4df;
+  color: #000000;
+  text-align: center;
+  width: 900px;
+  height: 600px;
+  padding: 30px 20px;
+  border-radius: 15px;
+  position: absolute;
+  box-shadow: 0 5px 20px rgba(245, 129, 245, 0.2);
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.6s ease;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* === PROFILE IMAGE WRAPPER === */
+.profile-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    red,
+    orange,
+    yellow,
+    green,
+    cyan,
+    blue,
+    violet,
+    red
+  );
+  background-size: 400% 400%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  animation: rainbow 6s linear infinite;
+}
+
+/* === PROFILE IMAGE === */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* === ANIMATIONS === */
+@keyframes rainbow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === SLIDE 1 === */
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgb(163, 73, 175);
+  margin-bottom: 10px;
+}
+
+.slide h2 {
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.slide h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.slide p {
+  font-size: 14px;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* === BUTTONS === */
+.next-btn, .prev-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgb(250, 210, 240);
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.next-btn:hover, .prev-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.next-btn { right: 15px; }
+.prev-btn { left: 15px; }
+
+/* === SLIDE 2 (MENU) === */
+.home-icon {
+  font-size: 60px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.menu button {
+  background-color: #7b66c6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menu button:hover {
+  background-color: #6246c9;
+}
+
+/* === SLIDE 3 (ABOUT ME) === */
+.about-card {
+  text-align: left;
+}
+
+.about-card h2 {
+  background-color: #7b66c6;
+  color: white;
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.about-card p {
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.about-content img {
+  width: 130px;
+  height: 130px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.about-content ul {
+  list-style-type: disc;
+  margin-left: 15px;
+  font-size: 14px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.back-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 25px;
+  background-color: #7b66c6;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #6246c9;
+}
+
+/* === SLIDE 4 (SKILL) === */
+.skill-title {
+  background-color: #7b66c6;
+  color: white;
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.skill-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill-box {
+  background-color: #cdb4db;
+  border-radius: 15px;
+  padding: 15px;
+  width: 380px;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.skill-box h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.skill-box p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #222;
+}
+
+.certificate-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #6b2fad;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.certificate-link:hover {
+  text-decoration: underline;
+  color: #3c1d7e;
+}
+
+.skill-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-top: 10px;
+  display: block;
+}
+
+/* === MODAL UNTUK CERTIFICATE === */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.modal img {
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #fff;
+  animation: fadeIn 0.3s ease;
+}
+
+.slide {
+  display: none;
+  text-align: center;
+  transition: opacity 0.5s;
+}
+
+.slide.active {
+  display: block;
+  opacity: 1;
+}
+
+.btn {
+  background-color: #7b5cf3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.certificate-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.cert-image {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* === SLIDE 6: AGUNA COURSE === */
+#slide6 {
+  background-color: #d8b4ef; /* ungu lembut */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#slide6 h2 {
+  color: #4a3b74;
+  background-color: #b896e0;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* grid untuk 5 sertifikat */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 di atas */
+  gap: 25px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 40px;
+  width: 90%;
+  max-width: 900px;
+}
+
+/* otomatis baris kedua akan berisi 2 gambar */
+.cert-grid img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+  object-fit: contain;
+}
+
+.cert-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Tombol kembali */
+#slide6 .btn {
+  margin-top: 40px;
+  background-color: #7b5cb8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#slide6 .btn:hover {
+  background-color: #6b4ca3;
+  transform: scale(1.05);
+}
+
+/* === SLIDE 7: FORTINET === */
+#slide7 {
+  background-color: #d8b4ef; /* Ungu lembut */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Judul dengan gaya bulat */
+#slide7 h2 {
+  color: #fff;
+  background-color: #7b5cb8;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+/* Container gambar agar sejajar kiri-kanan */
+#slide7 .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Baris gambar dua sejajar */
+#slide7 .image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Gaya gambar sertifikat */
+#slide7 img {
+  width: 360px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+#slide7 img:hover {
+  transform: scale(1.05);
+}
+
+/* Tombol kembali */
+#slide7 .btn {
+  margin-top: 40px;
+  background-color: #7b5cb8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#slide7 .btn:hover {
+  background-color: #6b4ca3;
+  transform: scale(1.05);
+}
+
+/* === SLIDE 8: LINKEDIN === */
+#slide8 {
+  background-color: #d8b4ef;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* Judul oval */
+#slide8 h2 {
+  color: #4a3b74;
+  background-color: #b896e0;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 35px;
+}
+
+/* Grid 2x2 agar semua foto simetris di tengah */
+.linkedin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: center;
+  align-items: center;
+  gap: 25px;
+  width: 70%;
+  max-width: 700px;
+}
+
+/* Gaya gambar — diperkecil sedikit agar pas di layar */
+.linkedin-grid img {
+  width: 260px;  /* sebelumnya 280px, sekarang sedikit lebih kecil */
+  height: auto;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+  object-fit: contain;
+}
+
+.linkedin-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Tombol kembali */
+#slide8 .btn {
+  margin-top: 30px;
+  background-color: #7b5cb8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#slide8 .btn:hover {
+  background-color: #6b4ca3;
+  transform: scale(1.05);
+}
+
+/* === SLIDE 9: PENDIDIKAN === */
+#slide9 {
+  text-align: center;
+  color: #fff;
+  padding: 40px;
+}
+
+/* Judul dengan frame ungu dan efek glow */
+.pendidikan-title {
+  display: inline-block;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color:  #ffffff;
+  border: 3px solid #9187eb;
+  padding: 10px 30px;
+  border-radius: 20px;
+  text-shadow: 0 0 10px rgba(228, 215, 247, 0.8);
+  box-shadow: 0 0 15px rgba(199, 157, 252, 0.5);
+  background: #9187eb;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+/* Efek hover: sedikit bercahaya */
+.pendidikan-title:hover {
+  color: #763e86;
+  border-color: #763e86;
+  box-shadow: 0 0 25px rgba(90, 55, 133, 0.8);
+  transform: scale(1.05);
+}
+
+/* === SLIDE 10: CONTACT === */
+#slide10 {
+  background-color: #d8b4ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+  padding: 40px;
+}
+
+.contact-title {
+  background-color: #7b66c6;   /* Warna latar belakang ungu */
+  color: white;                /* Warna teks putih */
+  padding: 10px 25px;          /* Jarak isi dari tepi (atas-bawah 10px, kiri-kanan 25px) */
+  border-radius: 25px;         /* Membuat bentuk lonjong/bulat di ujungnya */
+  margin-bottom: 30px;         /* Jarak bawah antar elemen lain (30px dari elemen di bawahnya) */
+  font-size: 18px;             /* Ukuran teks 18 piksel */
+  position: relative;          /* Mengizinkan elemen digeser relatif dari posisi normal */
+  top: -140px;                  /* Menggeser elemen ke atas sejauh 40px */
+}
+
+.contact-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 700px;
+  gap: 30px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #000;
+}
+
+.contact-info a {
+  color: #3d2fb7;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-photo img {
+  width: 150px;
+  height: 150px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}

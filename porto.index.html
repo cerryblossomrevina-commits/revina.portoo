@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Portofolio Revina</title>
+  <link rel="stylesheet" href="porto.style.css">
+</head>
+<body>
+
+  <!-- Slide 1 -->
+  <div class="slide active" id="slide1">
+    <h2>Halo Everyone</h2>
+    <div class="profile">
+      <img src="image.rillmari/potokits.1.jpg" alt="Foto Revina">
+    </div>
+    <h3>I'AM Revina</h3>
+    <p>
+      Saya seorang pelajar SMKN 1 Ngleok dan jurusan yang saya pilih adalah 
+      <strong>Teknik Komputer dan Jaringan</strong>.
+    </p>
+    <button class="next-btn" id="toSlide2">❯</button>
+  </div>
+
+  <!-- Slide 2 (Menu) -->
+  <div class="slide" id="slide2">
+    <button class="prev-btn" id="toSlide1">❮</button>
+    <div class="home-icon">🏠</div>
+    <br>
+    <br>
+    <div class="menu">
+      <button id="toAboutMe">About Me</button>
+      <button id="toSkill">Skill</button>
+      <button id="toPendidikan">Pendidikan</button>
+      <button id="toContact">Contact Me</button>
+  </div>
+  </div>
+
+  <!-- Slide 3 (About Me) -->
+  <div class="slide" id="slide3">
+    <button class="back-btn" id="backToMenu">⟲</button>
+    <div class="about-card">
+      <h2>About Me</h2>
+      <p>
+        Kini saya berusia 16 tahun dan duduk di bangku SMK kelas 11. 
+        Saya memiliki rasa penasaran yang tinggi terhadap dunia teknologi, 
+        oleh karena itu saya memilih jurusan <strong>Teknik Komputer dan Jaringan</strong>.
+        <br><br>
+        Saya suka menyanyi dan hampir setiap hari melakukannya, 
+        terutama ketika mendengarkan musik di sekitar saya. 
+        Saya juga suka kegiatan petualangan dan aktif mengikuti ekstrakurikuler <strong>Pramuka</strong>.
+      </p>
+      <div class="about-content">
+        <img src="image.rillmari/potogue.1.jpg" alt="Foto Revina">
+        <ul>
+          <li><strong>Nama:</strong> Revina Ardiana Putri</li>
+          <li><strong>Alamat:</strong> Dsn. Karanganyar Timur RT 03 RW 15</li>
+          <li><strong>Tempat, Tgl Lahir:</strong> Blitar, 13 Maret 2009</li>
+          <li><strong>Sekolah:</strong> SMK Negeri 1 Ngleok</li>
+          <li><strong>Hobi:</strong> Menyanyi, Menikmati Indahnya Senja</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 4 (Skill) -->
+  <div class="slide" id="slide4">
+    <button class="back-btn" id="backToMenu2">⟲</button>
+    <h2 class="skill-title">Skill</h2>
+
+    <div class="skill-section">
+      <!-- Networking -->
+      <div class="skill-box">
+        <h3>NETWORKING</h3>
+        <p>
+          Saya telah mengenal dan mengetahui tentang jaringan dasar,
+          dan juga dasar cara mengelola sebuah jaringan. Saya juga
+          pernah melakukan konfigurasi pada perangkat NETWORKING
+          seperti perangkat <strong>MIKROTIK</strong>.
+        </p>
+        <a href="#" class="certificate-link" id="certNetworking">CERTIFICATE...</a>
+        <img src="image.rillmari/crimping.1.jpg" alt="Networking" class="skill-img">
+      </div>
+
+      <!-- Sysadmin -->
+      <div class="skill-box">
+        <h3>SYSADMIN</h3>
+        <p>
+          Saya memiliki pengalaman sysadmin dengan menggunakan sistem
+          operasi <strong>Debian</strong>. Saya pernah mengatur domain
+          dan membuat tampilan awal website.
+        </p>
+        <a href="#" class="certificate-link" id="certSysadmin">CERTIFICATE...</a>
+        <img src="image.rillmari/ngelab.1.jpg" alt="Sysadmin" class="skill-img">
+      </div>
+    </div>
+  </div>
+
+ <!-- SLIDE 5: CERTIFICATE -->
+<div class="slide" id="slide5">
+  <div class="content">
+    <h2>CERTIFICATE</h2>
+    <p>
+      Selama menjalani kelas 10, saya berhasil mendapatkan beberapa sertifikat sebagai hasil dari usaha belajar dan mengikuti berbagai kegiatan. Sertifikat ini menjadi bukti pencapaian sekaligus penyemangat untuk terus mengembangkan kemampuan dan keterampilan. Semoga prestasi ini bisa menjadi langkah awal untuk meraih pencapaian yang lebih baik di masa mendatang.
+    </p>
+    <br>
+    <br>
+    <br>
+    <!-- Tombol menuju ke masing-masing sertifikat -->
+    <div class="certificate-buttons">
+      <button id="toAguna" class="btn">AGUNA</button>
+      <button id="toFortinet" class="btn">FORTINET</button>
+      <button id="toLinkedin" class="btn">LINKEDIN</button>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <button id="backToSkill" class="btn">⟲</button>
+  </div>
+</div>
+
+<!-- SLIDE 6: AGUNA -->
+<div class="slide" id="slide6">
+  <div class="content">
+    <h2>CERTIFICATE AGUNA COURSE</h2>
+    <br><br>
+    <div class="cert-grid">
+    <img src="image.rillmari/network.aguna.jpg" alt="Network Fundamental">
+    <img src="image.rillmari/linux.aguna.jpg" alt="Linux Fundamental">
+    <img src="image.rillmari/vm.aguna.jpg" alt="Virtual Machine Fundamental">
+    <img src="image.rillmari/pnetlab.aguna.jpg" alt="PNETlab">
+    <img src="image.rillmari/python.aguna.jpg" alt="Python Fundamental">
+  </div>
+    <br>
+    <button id="backToCertificate1" class="btn">Kembali ke Certificate</button>
+  </div>
+</div>
+
+<!-- SLIDE 7: FORTINET -->
+<div class="slide" id="slide7">
+  <div class="content">
+    <h2>CERTIFICATE FORTINET</h2>
+    <div class="image-row">
+      <img src="image.rillmari/intro.fortinet.jpg" alt="Fortinet Certificate 1">
+      <img src="image.rillmari/getting.fortinet.jpg" alt="Fortinet Certificate 2">
+    </div>
+    <br>
+    <button id="backToCertificate2" class="btn">Kembali ke Certificate</button>
+  </div>
+</div>
+
+
+<!-- SLIDE 8: LINKEDIN -->
+<div class="slide" id="slide8">
+  <div class="content">
+    <h2>CERTIFICATE LINKEDIN</h2>
+
+    <div class="linkedin-grid">
+      <img src="image.rillmari/introducting.linkedin.jpg" alt="Introduction to Artificial Intelligence">
+      <img src="image.rillmari/ethics.linkedin.jpg" alt="Ethics in the Age of Generative AI">
+      <img src="image.rillmari/what.linkedin.jpg" alt="What is Generative AI">
+      <img src="image.rillmari/career.linkedin.jpg" alt="Career Essentials in Generative AI">
+    </div>
+
+    <br>
+    <button id="backToCertificate3" class="btn">Kembali ke Certificate</button>
+  </div>
+</div>
+
+<!-- SLIDE 9: PENDIDIKAN -->
+<div class="slide" id="slide9">
+    <button class="back-btn" id="backToMenu3">⟲</button>
+    <h2 class="pendidikan-title">Pendidikan</h2>
+
+    <p class="pendidikan-text">
+      Saya merupakan pelajar di SMKN 1 Nglegok yang mengambil jurusan <strong>Teknik Komputer dan Jaringan</strong>. 
+      Ketertarikan saya terhadap dunia teknologi modern, seperti pemrograman, desain, dan aspek digital lainnya, 
+      menjadi alasan utama saya memilih jurusan ini untuk mengembangkan potensi dan pengetahuan saya di bidang tersebut.
+    </p>
+
+    <p class="pendidikan-text">
+      Dan semenjak bergabung dengan jurusan Teknik Komputer dan Jaringan, kini saya telah mempelajari berbagai hal, 
+      di antaranya adalah bagaimana mengelola jaringan komputer, mengatur sistem pada perangkat, serta memahami proses 
+      pembuatan dan pengelolaan situs web. Di sini saya juga mengikuti komunitas jurusan saya yaitu 
+      <strong>Komunitas IT SMKN 1 Nglegok (KITS)</strong>. Saya belajar banyak hal di komunitas.
+    </p>
+    <br>
+    <br>
+    <div class="pendidikan-sebelum">
+      <p><strong>Sebelumnya:</strong></p>
+      <p>SD : SD Negeri Modangan 02</p>
+      <p>SMP : SMP Negeri 02 Nglegok</p>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 10: CONTACT -->
+<div class="slide" id="slide10">
+  <button class="back-btn" id="backToMenu4">⟲</button>
+  <h2 class="contact-title">Contact Me</h2>
+
+  <div class="contact-content">
+    <div class="contact-info">
+      <p><strong>Email:</strong> cerryblossomrevina@gmail.com</p>
+      <p><strong>Instagram:</strong> @192.168.8.13</p>
+      <p><strong>Tiktok:</strong> @revina.ardiana.pu</p>
+      <p><strong>Website:</strong> 
+        <a href="http://revian13.blogspot.com/" target="_blank">revian13.blogspot.com</a>
+      </p>
+    </div>
+
+    <div class="contact-photo">
+      <img src="image.rillmari/pramuka.1.jpg" alt="Foto Revina">
+    </div>
+  </div>
+</div>
+
+
+  <script src="porto.script.js"></script>
+</body>
+</html>
